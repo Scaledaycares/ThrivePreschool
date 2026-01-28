@@ -352,7 +352,7 @@ a:hover {
   bottom: 20px;
   right: 20px;
   width: 425px;
-  height: 400px; /* same usable height as chat widget */
+  height: 450px; /* same as chat widget */
   display: none;
   flex-direction: column;
   z-index: 200;
@@ -360,6 +360,7 @@ a:hover {
 
 /* Header */
 #loc {
+  margin: 0; /* REMOVE GAP */
   background-color: green;
   color: white;
   padding: 12px;
@@ -371,11 +372,11 @@ a:hover {
   text-align: center;
 }
 
-/* Buttons auto-scale */
+/* Buttons */
 .location-button {
-  flex: 1; /* THIS makes all 5 fit perfectly */
+  flex: 1; /* auto scale for 5 buttons */
   width: 100%;
-  font-size: 24px;
+  font-size: 22px;
   background-color: #e5ae3d;
   color: white;
   font-weight: bold;
@@ -390,14 +391,12 @@ a:hover {
   justify-content: center;
 }
 
-/* First button rounded top */
+/* Rounded top button */
 .location-button:first-of-type {
   border-top: 5px solid black;
-  border-top-left-radius: 10px;
-  border-top-right-radius: 10px;
 }
 
-/* Last button rounded bottom */
+/* Rounded bottom button */
 .location-button:last-of-type {
   border-bottom-left-radius: 10px;
   border-bottom-right-radius: 10px;
